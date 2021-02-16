@@ -38,7 +38,7 @@
             @Override
             protected void hookOnNext(Integer value) {
                 request(1);
-                System.out.println("Value received is : " + value) ;
+                System.out.println("Value received is : " + value);
 
                 if(value == 4) cancel();
             }
